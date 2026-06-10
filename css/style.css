@@ -1,0 +1,234 @@
+:root {
+    --bg-color: #1b2838;
+    --card-bg: #171a21;
+    --text-color: #c7d5e0;
+    --accent-color: #66c0f4;
+    --delete-color: #e35353;
+    --success-color: #4caf50;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding-bottom: 40px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--card-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent-color);
+}
+
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    background-color: #2a475e;
+    border: 1px solid #101822;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.error {
+    color: var(--delete-color);
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #419bc7;
+}
+
+/* Search and Cards Grid */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.search-box input {
+    font-size: 16px;
+    padding: 12px;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.game-card {
+    background-color: var(--card-bg);
+    border: 1px solid #2a475e;
+    padding: 20px;
+    border-radius: 6px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.game-card h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #a3b1bc;
+}
+
+.game-card .tag {
+    display: inline-block;
+    background: #2a475e;
+    color: var(--accent-color);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.delete-btn {
+    background-color: var(--delete-color);
+    margin-top: 15px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background-color: #c73838;
+}
+
+/* API Page Table */
+.api-page {
+    grid-template-columns: 1fr;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: var(--card-bg);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #2a475e;
+}
+
+th {
+    background-color: #2a475e;
+    color: #fff;
+}
+
+#loading {
+    font-size: 18px;
+    color: var(--accent-color);
+    margin: 20px 0;
+}
+
+/* RESPONSIVE DESIGN (Mobile & Tablet) */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; /* Kthehet ne nje kolonë ne celular */
+    }
+    
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-links li {
+        margin: 0 10px;
+    }
+}

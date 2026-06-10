@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Carts Data</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎮 SteamLibrary</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="api.html" class="active">API Carts</a></li>
+        </ul>
+    </nav>
+
+    <div class="container api-page">
+        <h2>Të dhënat e Shportave nga DummyJSON API</h2>
+        <p>Më poshtë janë shfaqur të dhënat e marra përmes Fetch API:</p>
+        
+        <div id="loading">Duke ngarkuar të dhënat...</div>
+        
+        <div class="table-responsive">
+            <table id="carts-table" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>Cart ID</th>
+                        <th>User ID</th>
+                        <th>Total Products</th>
+                        <th>Total Price ($)</th>
+                        <th>Discounted Total ($)</th>
+                    </tr>
+                </thead>
+                <tbody id="carts-body">
+                    <!-- Ktu vin nga api.js -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+</body>
+</html>

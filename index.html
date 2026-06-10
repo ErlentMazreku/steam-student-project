@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steam Game Library</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎮 SteamLibrary</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Dashboard</a></li>
+            <li><a href="api.html">API Carts</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Forma per me i shtu lojrat -->
+        <div class="card form-section">
+            <h2>Shto një Lojë të Re</h2>
+            <form id="game-form">
+                <div class="form-group">
+                    <label for="title">Titulli i Lojës:</label>
+                    <input type="text" id="title" placeholder="Psh. Cyberpunk 2077">
+                    <span class="error" id="title-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="genre">Zhanri:</label>
+                    <input type="text" id="genre" placeholder="Psh. RPG, Action">
+                    <span class="error" id="genre-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="platform">Platforma:</label>
+                    <select id="platform">
+                        <option value="">Zgjidh platformën</option>
+                        <option value="PC">PC</option>
+                        <option value="PlayStation">PlayStation</option>
+                        <option value="Xbox">Xbox</option>
+                        <option value="Nintendo">Nintendo</option>
+                    </select>
+                    <span class="error" id="platform-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="year">Viti i Publikimit:</label>
+                    <input type="number" id="year" placeholder="Psh. 2020">
+                    <span class="error" id="year-error"></span>
+                </div>
+                <button type="submit" id="submit-btn">Regjistro Lojën</button>
+            </form>
+        </div>
+
+        <!-- Pjesa ku do e menagjoj filtrimin  -->
+        <div class="main-content">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Kërko lojërat sipas titullit, zhanrit ose platformës...">
+            </div>
+
+            <h2>Lojërat e Regjistruara</h2>
+            <div id="games-container" class="games-grid">
+                <!-- Lojrat qe vin nga JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
